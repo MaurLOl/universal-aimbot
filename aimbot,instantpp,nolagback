@@ -1,0 +1,12 @@
+--[[
+ .____                  ________ ___.    _____                           __                
+ |    |    __ _______   \_____  \\_ |___/ ____\_ __  ______ ____ _____ _/  |_  ___________ 
+ |    |   |  |  \__  \   /   |   \| __ \   __\  |  \/  ___// ___\\__  \\   __\/  _ \_  __ \
+ |    |___|  |  // __ \_/    |    \ \_\ \  | |  |  /\___ \\  \___ / __ \|  | (  <_> )  | \/
+ |_______ \____/(____  /\_______  /___  /__| |____//____  >\___  >____  /__|  \____/|__|   
+         \/          \/         \/    \/                \/     \/     \/                   
+          \_Welcome to LuaObfuscator.com   (Alpha 0.10.9) ~  Much Love, Ferib 
+
+]]--
+
+print("Loader executing...");local function v0() for v12,v13 in ipairs(game:GetService("Workspace"):GetDescendants()) do if v13:IsA("ProximityPrompt") then v13.HoldDuration=0;end end print("[Loader] Instant prompts loaded");end local function v1() local v3=game:GetService("Players");local v4=v3.LocalPlayer;local v5,v6,v7;local function v8() v7=game:GetService("RunService").Heartbeat:Connect(function() local v16=0;local v17;while true do if (v16==(927 -(214 + 713))) then if v6 then return;end v17=v4.Character and v4.Character:FindFirstChildOfClass("Humanoid") ;v16=1;end if (v16==(1 + 0)) then if (v17 and v17.RootPart) then v5=v17.RootPart.CFrame;end break;end end end);local v14=v4.Character and v4.Character:FindFirstChildOfClass("Humanoid") ;if (v14 and v14.RootPart) then v14.RootPart:GetPropertyChangedSignal("CFrame"):Connect(function() local v19=0 + 0 ;while true do if (v19==(878 -(282 + 595))) then game:GetService("RunService").Heartbeat:Wait();v6=false;break;end if (v19==0) then v6=true;v14.RootPart.CFrame=v5;v19=1638 -(1523 + 114) ;end end end);end v14.Died:Connect(function() if v7 then v7:Disconnect();end end);end v4.CharacterAdded:Connect(function(v15) repeat task.wait();until v15:FindFirstChildOfClass("Humanoid") repeat task.wait();until v15:FindFirstChildOfClass("Humanoid").RootPart v8();end);v4.CharacterRemoving:Connect(function() if v7 then v7:Disconnect();end end);v8();print("[Loader] NoLagBack loaded");end local function v2() local v9=0 + 0 ;local v10;local v11;while true do if (v9==(0 -0)) then v10,v11=pcall(function() loadstring(game:HttpGet("https://rscripts.net/raw/universal-hitbox-v10-open-source_1733529165192_LIstHcFlfK.txt",true))();end);if v10 then print("[Loader] Hitbox script loaded");else warn("[Loader] Failed to load hitbox script:",v11);end break;end end end v0();v1();v2();print("Full script loaded");
